@@ -1,0 +1,16 @@
+﻿@model WebApplication1.Models.Item1
+
+@{
+    var items = new List<string> { "John Wick", "Raid:Redemption", "Extraction" };
+}
+
+<p>This is the name of the item @Model.Name </p>
+<p>Best Action Movies</p>
+<ul>
+    @foreach(var item in items)
+    {
+        <li>@item</li>
+    }
+</ul>
+
+
